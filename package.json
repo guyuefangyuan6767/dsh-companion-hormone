@@ -1,0 +1,52 @@
+{
+  "name": "dsh-companion-hormone",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 神经化学状态插件：7 条化学轴随上下文起伏并回归基线，把生理劲头融入注意力与措辞，不报化学名词；驱动心情插件。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./hormone": "./lib/hormone.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "install-hormone.cmd",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guyuefangyuan6767/dsh-companion-hormone.git"
+  },
+  "homepage": "https://github.com/guyuefangyuan6767/dsh-companion-hormone#readme",
+  "bugs": {
+    "url": "https://github.com/guyuefangyuan6767/dsh-companion-hormone/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop",
+    "companion",
+    "hormone",
+    "neurochemistry",
+    "mood",
+    "companion",
+    "affection"
+  ]
+}
